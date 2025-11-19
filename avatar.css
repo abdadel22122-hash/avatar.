@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital@1&display=swap');
+*{
+font-family:'Ubntu' , sans-serif ;
+padding:0 ;
+margin: 0;
+
+} 
+a{
+    color: white;
+    text-decoration: none;
+}
+body{
+    background-image: linear-gradient(to right,#0c0537,#000000);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+.continer{
+    background-image:
+    linear-gradient(to right,#01022de5 30%,#00000088),
+    url(avatarphoto.jpg)
+    
+    ;
+background-position: center ;
+    width: 90%;
+    height: 640px;
+}
+.continer:hover{
+     background-image:
+    linear-gradient(to right,#01022de5 30%,transparent),
+    url(avatarphoto.jpg)
+    ;
+}
+.continer:active{
+     background-image:
+    linear-gradient(to right,#06061be5 50%,transparent),
+    url(avatarphoto.jpg)
+    ;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.logo{
+font-size: 30px;
+text-transform: uppercase;
+font-weight: 50px;
+}
+.logo:hover{
+    background-color: #021421;
+    color: #638288;
+    cursor: grab;
+}
+ul{
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul a{
+    border-bottom: 2px solid transparent;
+}
+ul a:hover{
+    border-bottom-color: white;
+    color: #43060d;
+    background-color: #041521;
+}
+.content{
+    color: white;
+    width: 50%;
+    margin-top: 50px;
+    padding: 30px;
+
+}
+.content h2{
+font-size: 100px;
+text-transform: uppercase;
+}
+.content h2:hover{
+font-size: 100px;
+text-transform: lowercase;
+background-color: #03110c;
+color: #826161;
+width: fit-content;
+border-radius: 50px;
+text-decoration: underline;
+}
+.content p{
+    letter-spacing: 2px;
+    width: 400px;
+    padding: 20px 0px;
+
+}
+.content p:hover{
+    color: #012e36;
+}
+.content button{
+    font-size: 30px;
+    padding: 6px 10px;
+    border-radius: 100px;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+.content button:hover{
+background-color:transparent ;
+border-color: white;
+color: white;
+}
